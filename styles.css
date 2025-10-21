@@ -1,0 +1,72 @@
+
+/* Dark esports / neon style */
+:root{
+  --bg:#07070b;
+  --panel:#0f1220;
+  --muted:#9aa3b2;
+  --accent:#ff3b3b;
+  --neon:#00e6ff;
+  --glass: rgba(255,255,255,0.04);
+  --card: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  --pad:16px;
+  font-family: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:radial-gradient(circle at 10% 10%, rgba(0,230,255,0.04), transparent 10%), var(--bg);color:#e6eef8}
+a{color:inherit}
+
+.app-dark{max-width:1100px;margin:24px auto;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.6)}
+
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-bottom:1px solid rgba(255,255,255,0.03)}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:56px;height:56px;background:linear-gradient(45deg,#ff3b3b,#ff8a00);border-radius:8px;padding:8px;box-shadow:0 6px 18px rgba(255,59,59,0.12)}
+.brand-text h1{margin:0;font-size:18px;letter-spacing:0.4px}
+.subtitle{font-size:12px;color:var(--muted)}
+
+.header-actions{display:flex;align-items:center;gap:12px}
+.pill{background:var(--glass);padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.03);font-weight:600}
+.btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--neon)}
+.btn.primary{background:var(--accent);color:#111}
+.btn.neon{background:linear-gradient(90deg,#ff3b3b,#ff8a00);color:#fff;box-shadow:0 6px 30px rgba(255,59,59,0.12);border-radius:12px}
+
+.badge{background:#ff3b3b;color:#fff;padding:4px 8px;border-radius:999px;font-size:12px;margin-left:6px}
+.hidden{display:none}
+
+.main-grid{display:grid;grid-template-columns:1fr 360px;gap:18px;padding:22px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)}
+.panel{min-height:520px}
+.panel-left{}
+.panel-right{position:sticky;top:18px;height:fit-content}
+
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);margin-bottom:14px}
+.login-card input{width:100%;padding:10px;margin-top:8px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit}
+.actions-row{display:flex;gap:8px;margin-top:12px}
+.muted{color:var(--muted)}
+.tiny{font-size:12px;color:var(--muted)}
+
+.company-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.company{padding:8px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);cursor:pointer;background:rgba(255,255,255,0.01)}
+.company.active{box-shadow:0 8px 30px rgba(0,230,255,0.04);border-color:rgba(0,230,255,0.14);background:linear-gradient(90deg, rgba(0,230,255,0.03), rgba(255,255,255,0.01))}
+
+.models-area{margin-top:12px}
+.search-row{display:flex;gap:8px;margin-bottom:10px}
+.search-row input{flex:1;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.03)}
+
+.models-list{display:flex;flex-direction:column;gap:8px}
+.model-item{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:linear-gradient(180deg, rgba(0,0,0,0.08), transparent)}
+.model-item .muted{color:var(--muted)}
+
+.cart-list{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+.req-card{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);background:rgba(255,255,255,0.01)}
+
+.sensi-values{background:linear-gradient(90deg, rgba(0,230,255,0.02), rgba(255,59,59,0.02));padding:12px;border-radius:8px}
+.small-card{font-size:13px}
+
+.footer{padding:12px 18px;background:linear-gradient(90deg, rgba(255,255,255,0.01), transparent);display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.02)}
+
+/* responsive */
+@media (max-width:900px){
+  .main-grid{grid-template-columns:1fr; padding:12px}
+  .panel-right{position:static}
+}
